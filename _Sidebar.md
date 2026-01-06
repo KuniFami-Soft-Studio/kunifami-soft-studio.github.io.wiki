@@ -5,7 +5,7 @@
 ### 📖 User Guide / 使い方
 * **[Getting Started / はじめての方へ](getting‐started)**
 * **[iPhone Setup / iPhoneでのコツ](setup‐for‐iphone)**
-* **[PC Setup / PCでの使い方](setup-for-pc)**
+* **[PC Setup / PCでの使い方](setup‐for‐pc)**
 
 ---
 
