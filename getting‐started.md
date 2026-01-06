@@ -1,4 +1,4 @@
-# 🚀 Getting Started / はじめての方へ
+# 🚀 Form Mirror Pro Getting Started / はじめての方へ
 **Perfect your form in 3 steps. / わずか3ステップで理想のフォームへ。**
 
 ---
