@@ -24,7 +24,7 @@
 
 ### 💬 Official SNS
 * [𝕏 Official Twitter](https://x.com/kunifami2025)
-* [📺 YouTube Channel](https://www.youtube.com/@kunifami)
+* [📺 YouTube Channel](http://www.youtube.com/@dogqoo4663)
 
 ---
 [© 2026 KuniFami Soft Studio](https://kunifami-soft-studio.github.io/)
