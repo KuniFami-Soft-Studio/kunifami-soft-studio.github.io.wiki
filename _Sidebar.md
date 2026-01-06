@@ -14,7 +14,7 @@
 * **[💃 Dance & Yoga / ダンス・ヨガ](dance‐form‐improvement)**
 * **[🏋️ Gym Training / 筋トレ](gym‐training‐tips)**
 * **[⚾ Baseball & Softball / 野球・ソフトボール](baseball‐softball‐tips)**
-* **[🎾 Tennis & Badminton / テニス・バドミントン](tennis-badminton-tips)**
+* **[🎾 Tennis & Badminton / テニス・バドミントン](tennis‐badminton‐tips)**
 * **[🏐 Volleyball & Basketball / バレー・バスケ]()**
 * **[🎸 Musical Instruments & Others]()**
 
