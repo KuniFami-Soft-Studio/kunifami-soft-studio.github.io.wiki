@@ -1,4 +1,5 @@
-# 📱 Form Mirror Pro iPhone Setup & Tips / iPhoneでの使い方のコツ
+# Form Mirror Pro
+# 📱 Setup & Tips / iPhoneでの使い方のコツ
 **Maximize your training experience on mobile. / iPhoneで最高の練習環境を作るために。**
 
 ---
