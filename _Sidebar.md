@@ -17,7 +17,7 @@
 ---
 
 ### 🎥 Features / 機能紹介
-* **[Smart Sync Recording / 録画機能](smart-sync-recording)**
+* **[Smart Sync Recording / 録画機能](smart‐sync‐recording)**
 * **[Why Video Delay? / 遅延再生のメリット](video‐delay‐guide)**
 
 ---
