@@ -11,7 +11,7 @@
 
 ### 🎯 Sport Specific / 競技別Tips
 * **[⛳ Golf Swing / ゴルフ](golf‐swing‐check‐tips)**
-* **[💃 Dance & Yoga / ダンス・ヨガ](dance-form-improvement)**
+* **[💃 Dance & Yoga / ダンス・ヨガ](dance‐form‐improvement)**
 * **[🏋️ Gym Training / 筋トレ](gym-training-tips)**
 
 ---
