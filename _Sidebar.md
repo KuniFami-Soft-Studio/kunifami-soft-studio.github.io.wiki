@@ -13,6 +13,10 @@
 * **[⛳ Golf Swing / ゴルフ](golf‐swing‐check‐tips)**
 * **[💃 Dance & Yoga / ダンス・ヨガ](dance‐form‐improvement)**
 * **[🏋️ Gym Training / 筋トレ](gym‐training‐tips)**
+* **[⚾ Baseball & Softball / 野球・ソフトボール]()**
+* **[🎾 Tennis & Badminton / テニス・バドミントン]()**
+* **[🏐 Volleyball & Basketball / バレー・バスケ]()**
+* **[🎸 Musical Instruments & Others]()**
 
 ---
 
