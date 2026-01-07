@@ -16,6 +16,8 @@
 * **[⚾ Baseball & Softball / 野球・ソフトボール](baseball‐softball‐tips)**
 * **[🎾 Tennis & Badminton / テニス・バドミントン](tennis‐badminton‐tips)**
 * **[🏐 Volleyball & Basketball / バレー・バスケ](volleyball‐basketball‐tips)**
+* **[🏹 Archery Guide / アーチェリー](archery-form-tips)**
+* **[🎳Bowling Guide / ボウリング](bowling-form-tips)**
 * **[🎸 Musical Instruments & Others](instruments‐others‐tips)**
 
 ---
