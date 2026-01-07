@@ -9,8 +9,21 @@
 
 * 📱 **For iPhone / iPad (Recommended)**
   👉 **[Launch iPhone App](https://kunifami-soft-studio.github.io/form-mirror-pro-iphone/?utm_source=wiki&utm_medium=getting-started)**
-  * **EN:** For the best experience, tap the "Share" button in Safari and select **"Add to Home Screen."** It will run in full-screen mode like a native app.
-  * **JP:** Safariの「共有」ボタンから**「ホーム画面に追加」**してください。全画面表示になり、アプリと同じ感覚で快適に使えます。
+  ##       iPhoneユーザーには2つの使い方があります。目的に合わせて選んでください。
+
+### A. Record & Sync / 録画・シンクロ機能を使いたい
+👉 **Use Safari directly / Safariでそのまま使う**
+* **EN:** To use the **Recording (Smart Sync)** feature, you must use Safari. The "Add to Home Screen" mode currently restricts video saving on iOS.
+* **JP:** **録画（スマート・シンクロ）機能**を使いたい場合は、Safariでそのまま使用してください。「ホーム画面に追加」した状態では、Appleの制限により動画の保存ができない場合があります。
+
+### B. Daily Practice / 日々のフォーム確認（全画面表示）
+👉 **Add to Home Screen / ホーム画面に追加**
+* **EN:** Best for **Real-time Delay playback** only. It provides a clean, full-screen experience without address bars.
+* **JP:** **遅延再生（ミラー）のみ**で練習する場合はこちらが最適です。アドレスバーが消え、全画面で自分のフォームに集中できます。
+* **How to:** Open Safari → Tap "Share" → Select "Add to Home Screen".
+
+* **EN:** By adding the app to your Home Screen, you can use it in **Full-Screen Mode** without the Safari address bar blocking your view.
+* **JP:** Safariの「共有」ボタンから**「ホーム画面に追加」**してください。アドレスバーが消え、アプリと同じ**全画面表示**で快適に使えます。
 
 * 💻 **For PC / Mac**
   👉 **[Launch PC App](https://kunifami-soft-studio.github.io/form-mirror-pro-pc/?utm_source=wiki&utm_medium=getting-started)**
