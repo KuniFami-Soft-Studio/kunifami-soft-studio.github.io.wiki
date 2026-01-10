@@ -6,7 +6,7 @@
 * **[Getting Started / はじめての方へ](getting‐started)**
 * **[iPhone Setup / iPhoneでのコツ](setup‐for‐iphone)**
 * **[PC Setup / PCでの使い方](setup‐for‐pc)**
-
+* **[FAQ / よくある質問](faq)**
 ---
 
 ### 🎯 Sport Specific / 競技別Tips
